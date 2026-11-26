@@ -14,5 +14,7 @@ end entity merge8;
 
 architecture structural of merge8 is
 begin
-  -- TODO: M5 implements this block. Do NOT change the port list without telling the team.
+-- Concatenate A and B into an 8-bit output
+   y <= a & b;
+
 end architecture structural;
