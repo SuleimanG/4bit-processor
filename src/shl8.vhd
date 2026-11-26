@@ -14,5 +14,6 @@ end entity shl8;
 
 architecture structural of shl8 is
 begin
-  -- TODO: M5 implements this block. Do NOT change the port list without telling the team.
+-- Concatenate A and B, then shift left once
+    y <= a(2 downto 0) & b & '0';
 end architecture structural;
