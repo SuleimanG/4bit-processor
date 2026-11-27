@@ -1,5 +1,5 @@
 -- processor_core.vhd
--- Owner: M8
+-- Owner: M8 name : Ziad Khairy & Suleiman
 -- Top level: the combinational ALU followed by the single output register.
 -- The output changes only on the rising edge of clk.
 library ieee;
