@@ -16,4 +16,4 @@ begin
   -- Circular shift right by one: bit 0 wraps around to bit 3.
   -- Output (MSB first) is B0 B3 B2 B1.
   y <= b(0) & b(3 downto 1);
-end architecture structura
+end architecture structural;
