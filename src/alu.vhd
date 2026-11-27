@@ -1,5 +1,5 @@
 -- alu.vhd
--- Owner: M8 name: Ziad Khairy
+-- Owner: M8 name: Ziad Khairy & Sulieman 
 -- Purely combinational, purely structural: instantiates the blocks and routes
 -- them with internal signals. Only ieee.std_logic_1164 is used.
 library ieee;
